@@ -78,13 +78,29 @@ def main() -> None:
          "Synthetic round 1 (generated from KB docs after the lexicon was written; used for error analysis, "
          "so NOT held out any more. First measurement, before the loanword fix: 0.92 overall / 0.71 ne_deva at k=3)"),
         ("synthetic_queries_v2.jsonl", "synthetic_round2_heldout",
-         "Synthetic round 2: fresh queries generated after all retrieval changes, never used for tuning (held out)"),
+         "Synthetic round 2: fresh queries generated after the loanword fix and never used for tuning (held out). "
+         "Measured before the later pricing-section regrouping (driven by labelled message c028): 0.99 overall / 0.95 ne_deva at k=4"),
     ]:
         path = ROOT / "eval" / fname
         if path.exists():
             synth = [{"id": f"s{i}", "query": q["query"], "gold": {family(q["doc"])}, "group": q["lang_mode"]} for i, q in enumerate(read_jsonl(path))]
             report[key] = evaluate(synth, idx, kb)
             md += ["", table(title, report[key])]
+
+    sections = json.loads((ROOT / "eval" / "section_labels.json").read_text())
+    by_id = {r["id"]: r for r in recs}
+    sec_rows = []
+    for cid, gold in sections.items():
+        if cid.startswith("_"):
+            continue
+        got = [c.id for c in idx.search(by_id[cid]["message"], k=max(KS))]
+        sec_rows.append({k: len(set(gold) & set(got[:k])) / len(gold) for k in KS} | {"id": cid})
+    report["pricing_section_recall"] = {f"engine@{k}": round(statistics.mean(r[k] for r in sec_rows), 3) for k in KS}
+    report["pricing_section_misses@4"] = [r["id"] for r in sec_rows if r[4] < 1]
+    md += ["", f"### Section-level recall, pricing questions (n={len(sec_rows)}, hand-annotated in eval/section_labels.json)", "",
+           "| " + " | ".join(f"engine@{k}" for k in KS) + " |", "|" + "---|" * len(KS),
+           "| " + " | ".join(f"{report['pricing_section_recall'][f'engine@{k}']:.2f}" for k in KS) + " |", "",
+           f"Misses at k=4: {', '.join(report['pricing_section_misses@4']) or 'none'}"]
 
     toks = {k: round(context_tokens(idx, [r["message"] for r in load_records()], k)) for k in KS}
     whole_kb = sum(len(ENC.encode(c.text)) for c in idx.chunks)

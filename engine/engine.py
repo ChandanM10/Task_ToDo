@@ -20,7 +20,7 @@ from .leads import Lead, extract_lead
 from .llm import LLM, Trace, parse_json
 from .lexicon import _GROUPS
 from .retrieval import Index, analyze
-from .text import DEVA_WORD, dominant_script, reply_target
+from .text import DEVA_WORD, dominant_script, fold_deva, fold_latin, reply_target
 
 EMAIL = PROFILE["escalation"]["email"]
 HOURS = PROFILE["escalation"]["hours"]
@@ -60,6 +60,24 @@ _THANKS = {"thanks", "thank", "thx", "dhanyabad", "dhanyabaad", "dhanyawad", "�
 _NOT_TOPICS = {"branch", "address location", "contact phone whatsapp email"}
 _TOPIC_TERMS = {t for exp, _ in _GROUPS if exp not in _NOT_TOPICS for t in analyze(exp)
                 if len(t) >= 4 and not t.isdigit() and t != "branch"}
+
+
+# Nepali day names -> English. The KB states hours by English day; gpt-oss-120b read
+# "aaitabar" (Sunday) as a weekday on c044 and quoted Monday-Friday hours. A one-line gloss
+# in the prompt costs ~15 tokens and only appears when a Nepali day name is present.
+_DAY_NAMES = {"sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"}
+_DAY_GLOSS = {(fold_latin(f) if f.isascii() else fold_deva(f)): exp.title()
+              for exp, forms in _GROUPS if exp in _DAY_NAMES for f in forms.split() if f != exp}
+
+
+def day_gloss(message: str) -> str:
+    seen = []
+    for raw in re.findall(rf"{DEVA_WORD}|[A-Za-z]+", message):
+        tok = fold_latin(raw) if raw.isascii() else fold_deva(raw)
+        for form, day in _DAY_GLOSS.items():
+            if tok.startswith(form) and len(form) >= 4 and (raw, day) not in seen:
+                seen.append((raw, day))
+    return "; ".join(f'"{w}" means {d}' for w, d in seen)
 
 
 def classify(message: str, lead: Lead) -> str:
@@ -122,11 +140,16 @@ def template_reply(intent: str, lang: str, lead: Lead) -> str:
     return reply
 
 
-FALLBACK = {
-    "en": f"Sorry, I don't have reliable information on that. Please contact us at {EMAIL} or WhatsApp {WHATSAPP} ({HOURS}).",
-    "ne_deva": f"माफ गर्नुहोला, यस बारे मसँग पक्का जानकारी छैन। कृपया {EMAIL} वा ह्वाट्सएप {WHATSAPP} मा सम्पर्क गर्नुहोला ({HOURS})।",
-    "ne_latin": f"Maaf garnu hola, yo bare malai pakka jankari chhaina. Kripaya {EMAIL} ma email garnus wa WhatsApp {WHATSAPP} ma sampark garnus ({HOURS}).",
+# A refusal is a policy statement: written once, reviewed, translated once. The model only
+# decides WHETHER to refuse (status "not_in_kb"); it never writes the refusal, because a
+# generated refusal can smuggle in an improvised fact ("we have no weight-loss package",
+# seen on c024 in the gpt-oss-20b subset run, which the KB never says).
+REFUSAL = {
+    "en": f"Sorry, I don't have that information and can't arrange it here. Please contact our team at {EMAIL} or WhatsApp {WHATSAPP} ({HOURS}).",
+    "ne_deva": f"माफ गर्नुहोला, यस बारे मसँग जानकारी छैन र यहाँबाट मिलाउन सक्दिनँ। कृपया हाम्रो टिमलाई {EMAIL} मा इमेल वा ह्वाट्सएप {WHATSAPP} मा सम्पर्क गर्नुहोला ({HOURS})।",
+    "ne_latin": f"Maaf garnu hola, yo bare malai jankari chhaina ra yaha bata milauna sakdina. Kripaya hamro team lai {EMAIL} ma email garnus wa WhatsApp {WHATSAPP} ma sampark garnus ({HOURS}).",
 }
+FALLBACK = REFUSAL
 
 
 def _lead_instruction(lead: Lead) -> str:
@@ -197,10 +220,12 @@ class Engine:
         msgs = [{"role": "system", "content": SYSTEM}]
         for turn in history[-self.history_turns:]:
             msgs.append({"role": "assistant" if turn["role"] == "bot" else "user", "content": turn["text"][:300]})
+        gloss = day_gloss(message)
         msgs.append({"role": "user", "content": (
             f"KNOWLEDGE:\n{context or '(nothing relevant found)'}\n\n"
-            f"Write the reply in: {LANG[lang]}.\nLead capture: {_lead_instruction(lead)}\n\n"
-            f"CUSTOMER MESSAGE:\n{message}")})
+            f"Write the reply in: {LANG[lang]}.\nLead capture: {_lead_instruction(lead)}\n"
+            + (f"Day names in the message: {gloss}.\n" if gloss else "")
+            + f"\nCUSTOMER MESSAGE:\n{message}")})
 
         data = self._call("generate", msgs, trace)
         t0 = time.perf_counter()
@@ -221,7 +246,9 @@ class Engine:
 
         shadow = (data or {}).get("lead") or {}
         shadow = {k: shadow.get(k) for k in ("name", "phone", "preferred_branch")}
-        return {**base, "reply": data["reply"].strip(), "status": data.get("status"),
+        model_reply = data["reply"].strip()
+        reply = REFUSAL[lang] if data.get("status") == "not_in_kb" else model_reply
+        return {**base, "reply": reply, "model_reply": model_reply, "status": data.get("status"),
                 "lead_variants": {"deterministic": lead.as_dict(), "llm_shadow": shadow},
                 "retrieved": [c.id for c in chunks], "context": context, "guard": guard, **self._totals(trace)}
 

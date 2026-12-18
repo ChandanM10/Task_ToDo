@@ -1,0 +1,12 @@
+{
+  "_note": "Hand-annotated section-level gold for messages citing 04-membership-pricing.md, which the engine splits into two chunks. Document-level labels cannot see a section miss (found on c028 and c001), so retrieval_eval.py also reports recall against these.",
+  "c001": ["04-membership-pricing.md#plans"],
+  "c002": ["04-membership-pricing.md#plans"],
+  "c015": ["04-membership-pricing.md#fees-and-discounts"],
+  "c019": ["04-membership-pricing.md#plans", "04-membership-pricing.md#fees-and-discounts"],
+  "c021": ["04-membership-pricing.md#plans"],
+  "c028": ["04-membership-pricing.md#plans"],
+  "c041": ["04-membership-pricing.md#plans"],
+  "c045": ["04-membership-pricing.md#fees-and-discounts"],
+  "c056": ["04-membership-pricing.md#plans"]
+}

@@ -11,7 +11,7 @@ recall on the labelled set and on a synthetic held-out set of queries this file 
 # by engine.text.fold_latin before lookup, so one spelling of each is enough).
 _GROUPS: list[tuple[str, str]] = [
     # money
-    ("price fee cost npr", "parcha parne lagcha lagne shulka sulka mulya dam paisa rate charge charges rupees rs rupaiya पर्छ पर्ने लाग्छ लाग्ने शुल्क मूल्य दाम पैसा रुपैयाँ रकम कति_पर्छ"),
+    ("price fee cost npr", "how_much parcha parne lagcha lagne shulka sulka mulya dam paisa rate charge charges rupees rs rupaiya पर्छ पर्ने लाग्छ लाग्ने शुल्क मूल्य दाम पैसा रुपैयाँ रकम कति_पर्छ"),
     ("monthly month", "mahina mahinako masik month monthly मासिक महिना महिनाको"),
     ("12 months year", "barsa barsha sal salko year yearly annual वर्ष बर्ष साल वार्षिक"),
     ("membership plan", "sadasyata yojana package plan membership सदस्यता योजना प्याकेज प्लान"),

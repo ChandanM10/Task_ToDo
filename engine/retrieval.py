@@ -32,13 +32,18 @@ NE_PAIR = {
     "17-rad-ra-firta-ne.md": "16-cancellation-refund.md",
     "23-mahila-samaya-ne.md": "22-women-only-hours.md",
 }
-# 05's sections -> 04's sections (by heading)
-_PRICING_SECTION_PAIR = {
-    "Plan comparison": ["योजना र शुल्क", "_intro"],
-    "One-time and short-term": ["अन्य शुल्क"],
-    "Discounts": ["छुट"],
-    "Branch surcharge": ["छुट"],  # 05 keeps the surcharge and no-instalment lines under छुट
+# Long documents are split into groups of '## ' sections. A price modifier stays in the same
+# chunk as the prices it modifies: splitting "Branch surcharge" from "Plan comparison" let a
+# Jhamsikhel Premium question retrieve the surcharge without the base price (found on c028).
+SECTION_GROUPS = {
+    "04-membership-pricing.md": {
+        "plans": ["Plan comparison", "Branch surcharge"],
+        "fees-and-discounts": ["One-time and short-term", "Discounts"],
+    },
 }
+# Lines of the Nepali pair that belong with each group (05 keeps the surcharge and the
+# no-instalment lines under its discounts heading).
+_NE_LINE_ROUTES = {"plans": ["झम्सिखेल शाखामा प्रिमियम", "किस्ता", "प्रिमियम |", "बेसिक |", "प्लस |", "भ्याट"]}
 SPLIT_OVER_CHARS = 1500
 
 
@@ -155,17 +160,22 @@ def load_chunks(kb_dir: Path = KB_DIR) -> list[Chunk]:
         if name in NE_PAIR:
             continue
         ne_text = docs.get(ne_for.get(name, ""), "")
-        if len(text) <= SPLIT_OVER_CHARS:
+        if len(text) <= SPLIT_OVER_CHARS or name not in SECTION_GROUPS:
             chunks.append(Chunk(name, name, text.strip(), text + "\n" + ne_text))
             continue
-        secs = _sections(text)
-        intro = secs[0][1].strip()
-        ne_secs = dict(_sections(ne_text)) if ne_text else {}
-        for title, body in secs[1:]:
-            slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
-            paired = " ".join(ne_secs.get(t, "") for t in _PRICING_SECTION_PAIR.get(title, []))
-            chunk_text = f"{intro}\n\n{body.strip()}"
-            chunks.append(Chunk(f"{name}#{slug}", name, chunk_text, chunk_text + "\n" + paired))
+        secs = dict(_sections(text))
+        intro = secs.pop("_intro").strip()
+        ne_lines = [l for l in ne_text.splitlines() if l.strip() and not l.startswith("#")]
+        for slug, titles in SECTION_GROUPS[name].items():
+            body = "\n\n".join(secs[t].strip() for t in titles)
+            keys = _NE_LINE_ROUTES.get(slug)
+            if keys is not None:
+                paired = [l for l in ne_lines if any(k in l for k in keys)]
+            else:
+                routed = {l for l in ne_lines for ks in _NE_LINE_ROUTES.values() if any(k in l for k in ks)}
+                paired = [l for l in ne_lines if l not in routed]
+            chunk_text = f"{intro}\n\n{body}"
+            chunks.append(Chunk(f"{name}#{slug}", name, chunk_text, chunk_text + "\n" + "\n".join(paired)))
     return chunks
 
 
