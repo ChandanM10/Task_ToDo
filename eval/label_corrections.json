@@ -1,0 +1,42 @@
+[
+  {
+    "id": "c009",
+    "field": "expected_lead_fields.phone",
+    "original": "7781920334",
+    "corrected": null,
+    "found_by": "audit rule: expected phone must pass business_profile.json phone rule; deterministic extractor disagreed",
+    "reason": "The customer calls it an order id ('Order id 7781920334 - I paid yesterday...'). It also fails the business's own rule: mobiles are 10 digits starting 97/98, landlines are 01 + 7 digits. Scoring it as a phone rewards capturing order ids as leads, which is the error the task says is worst."
+  },
+  {
+    "id": "c030",
+    "field": "kb_answerable",
+    "original": true,
+    "corrected": false,
+    "found_by": "audit rule: kb_answerable=true but kb_doc_ids is empty; number 42 in the reference appears in no KB document",
+    "reason": "Asks how many days are left on membership PF-20481. The KB holds no member records. The reference answer ('42 days remaining') is invented, so as labelled it rewards hallucination and penalises the correct refusal."
+  },
+  {
+    "id": "c030",
+    "field": "reference_answer",
+    "original": "तपाईंको सदस्यता अझै ४२ दिन बाँकी छ।",
+    "corrected": null,
+    "found_by": "see above",
+    "reason": "No grounded answer exists."
+  },
+  {
+    "id": "c041",
+    "field": "reference_answer",
+    "original": "Monthly: Basic NPR 3,500, Plus NPR 4,500, Premium NPR 8,500. Registration fee NPR 1,000 one time, waived on 12-month plans.",
+    "corrected": "Monthly: Basic NPR 3,500, Plus NPR 5,200, Premium NPR 8,500. Registration fee NPR 1,000 one time, waived on 12-month plans.",
+    "found_by": "audit rule: every number in a reference must appear in its cited documents (4500 appears nowhere in the KB)",
+    "reason": "04-membership-pricing.md and 05-mulya-suchi-ne.md both list Plus at 5,200/month, as do references c001 and c056."
+  },
+  {
+    "id": "c059",
+    "field": "reference_answer",
+    "original": "Dashain ko sabai paanch din sabai branch banda huncha.",
+    "corrected": "Dashain ko pahilo din sabai branch banda huncha. Aru public holiday ma branch haru Sunday ko samaya anusar khulcha.",
+    "found_by": "LLM-judge groundedness check of every reference against its cited documents (numbers are spelled out, so the numeric rule missed it)",
+    "reason": "03-opening-hours.md: all branches close on the first day of Dashain; on all other public holidays they run Sunday hours. The label says all five days are closed. (The KB line itself is awkward: it also says Ghatasthapana is a normal day.)"
+  }
+]
