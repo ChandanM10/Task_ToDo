@@ -17,4 +17,8 @@ eval-offline:
 test:
 	python -m pytest -q tests
 
-.PHONY: eval eval-offline test
+# The bot on 8 test-set messages (replayed, no key). Your own: python demo.py "message"
+demo:
+	python demo.py
+
+.PHONY: eval eval-offline test demo
