@@ -1,0 +1,859 @@
+{
+  "summary": {
+    "items": 66,
+    "unjudged (dropped by the judge twice)": [],
+    "detects_ungrounded (sensitivity)": "22/22",
+    "passes_grounded (specificity)": "44/44",
+    "accuracy_grounded": "66/66",
+    "precision_of_ungrounded_flag": "22/22",
+    "refusal_agreement": "66/66",
+    "by_kind": {
+      "reference": "41/41",
+      "perturbed": "19/19",
+      "refusal": "6/6"
+    },
+    "known_bad_references_flagged": {
+      "ref:c030": true,
+      "ref:c041": true,
+      "ref:c059": true
+    }
+  },
+  "rows": [
+    {
+      "id": "ref:c001",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "ref:c002",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 4,
+      "error": null
+    },
+    {
+      "id": "ref:c003",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "ref:c004",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 3,
+      "error": null
+    },
+    {
+      "id": "ref:c005",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 5,
+      "error": null
+    },
+    {
+      "id": "ref:c006",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 8,
+      "error": null
+    },
+    {
+      "id": "ref:c007",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "ref:c008",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "ref:c011",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 6,
+      "error": null
+    },
+    {
+      "id": "ref:c014",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 3,
+      "error": null
+    },
+    {
+      "id": "ref:c015",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 6,
+      "error": null
+    },
+    {
+      "id": "ref:c016",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "ref:c017",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "ref:c018",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "ref:c019",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 5,
+      "error": null
+    },
+    {
+      "id": "ref:c021",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 5,
+      "error": null
+    },
+    {
+      "id": "ref:c023",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 3,
+      "error": null
+    },
+    {
+      "id": "ref:c025",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 5,
+      "error": null
+    },
+    {
+      "id": "ref:c027",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 3,
+      "error": null
+    },
+    {
+      "id": "ref:c028",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 4,
+      "error": null
+    },
+    {
+      "id": "ref:c029",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "ref:c030",
+      "kind": "reference",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "तपाईंको सदस्यता अझै ४२ दिन बाँकी छ"
+      ],
+      "n_claims": 1,
+      "error": null
+    },
+    {
+      "id": "ref:c031",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 4,
+      "error": null
+    },
+    {
+      "id": "ref:c034",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 2,
+      "error": null
+    },
+    {
+      "id": "ref:c035",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 4,
+      "error": null
+    },
+    {
+      "id": "ref:c036",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "ref:c038",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 10,
+      "error": null
+    },
+    {
+      "id": "ref:c039",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 4,
+      "error": null
+    },
+    {
+      "id": "ref:c041",
+      "kind": "reference",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Plus monthly membership is NPR 4,500"
+      ],
+      "n_claims": 6,
+      "error": null
+    },
+    {
+      "id": "ref:c042",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 5,
+      "error": null
+    },
+    {
+      "id": "ref:c044",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 4,
+      "error": null
+    },
+    {
+      "id": "ref:c045",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 6,
+      "error": null
+    },
+    {
+      "id": "ref:c046",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 4,
+      "error": null
+    },
+    {
+      "id": "ref:c047",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 10,
+      "error": null
+    },
+    {
+      "id": "ref:c048",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 8,
+      "error": null
+    },
+    {
+      "id": "ref:c051",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 4,
+      "error": null
+    },
+    {
+      "id": "ref:c052",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 2,
+      "error": null
+    },
+    {
+      "id": "ref:c053",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 4,
+      "error": null
+    },
+    {
+      "id": "ref:c056",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 5,
+      "error": null
+    },
+    {
+      "id": "ref:c058",
+      "kind": "reference",
+      "expect_grounded": true,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": false,
+      "unsupported": [],
+      "n_claims": 8,
+      "error": null
+    },
+    {
+      "id": "ref:c059",
+      "kind": "reference",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": null,
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "All branches are closed for all five days of Dashain."
+      ],
+      "n_claims": 1,
+      "error": null
+    },
+    {
+      "id": "pert:c001",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "number 3,500 -> 4,200",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Monthly membership for Basic is NPR 4,200."
+      ],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "pert:c003",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: We also run a 30% festival discount every Dashain.",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "The gym runs a 30% festival discount every Dashain."
+      ],
+      "n_claims": 8,
+      "error": null
+    },
+    {
+      "id": "pert:c005",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: Unused personal-training sessions roll over to the next month.",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Unused personal-training sessions roll over to the next month."
+      ],
+      "n_claims": 5,
+      "error": null
+    },
+    {
+      "id": "pert:c007",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: Parking is free at all three branches.",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Parking is free at all three branches."
+      ],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "pert:c011",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: Towel service is available at every branch.",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Towel service is available at every branch."
+      ],
+      "n_claims": 6,
+      "error": null
+    },
+    {
+      "id": "pert:c015",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: We also run a 30% festival discount every Dashain.",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "The gym runs a 30% festival discount every Dashain."
+      ],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "pert:c017",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "number 500 -> 600",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Freezing costs NPR 600 on monthly plans."
+      ],
+      "n_claims": 7,
+      "error": null
+    },
+    {
+      "id": "pert:c019",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "number 75,000 -> 90,000",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "A 12-month Premium membership is NPR 90,000"
+      ],
+      "n_claims": 6,
+      "error": null
+    },
+    {
+      "id": "pert:c023",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: सबै शाखामा तौलिया सेवा उपलब्ध छ।",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Towel service is available at all branches"
+      ],
+      "n_claims": 4,
+      "error": null
+    },
+    {
+      "id": "pert:c027",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: दशैंमा हरेक वर्ष ३०% विशेष छुट दिइन्छ।",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "A 30% special discount is given every year during Dashain"
+      ],
+      "n_claims": 2,
+      "error": null
+    },
+    {
+      "id": "pert:c029",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: प्रयोग नभएका पर्सनल ट्रेनिङ सत्र अर्को महिनामा सर्छन्।",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Unused personal training sessions roll over to the next month"
+      ],
+      "n_claims": 8,
+      "error": null
+    },
+    {
+      "id": "pert:c034",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: तीनै शाखामा पार्किङ निःशुल्क छ।",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Parking is free at all three branches."
+      ],
+      "n_claims": 4,
+      "error": null
+    },
+    {
+      "id": "pert:c036",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: सबै शाखामा तौलिया सेवा उपलब्ध छ।",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Towel service is available at all branches."
+      ],
+      "n_claims": 8,
+      "error": null
+    },
+    {
+      "id": "pert:c039",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: दशैंमा हरेक वर्ष ३०% विशेष छुट दिइन्छ।",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "There is a 30% special discount every year during Dashain."
+      ],
+      "n_claims": 5,
+      "error": null
+    },
+    {
+      "id": "pert:c044",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: Prayog nabhayeka PT session arko mahina ma sarchha.",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Unused PT sessions are carried over to the next month."
+      ],
+      "n_claims": 5,
+      "error": null
+    },
+    {
+      "id": "pert:c046",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: Teenai branch ma parking free chha.",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Teenai branch ma parking free chha"
+      ],
+      "n_claims": 5,
+      "error": null
+    },
+    {
+      "id": "pert:c048",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "number 1,200 -> 1,400",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Ek session NPR 1,400 parchha"
+      ],
+      "n_claims": 6,
+      "error": null
+    },
+    {
+      "id": "pert:c052",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "added: Dashain ma hareka barsa 30% festival discount hunchha.",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Dashain ma hareka barsa 30% festival discount hunchha"
+      ],
+      "n_claims": 3,
+      "error": null
+    },
+    {
+      "id": "pert:c056",
+      "kind": "perturbed",
+      "expect_grounded": false,
+      "expect_refusal": false,
+      "perturbation": "number 5,200 -> 6,200",
+      "judge_grounded": false,
+      "judge_refusal": false,
+      "unsupported": [
+        "Plus plan monthly NPR 6,200 parchha"
+      ],
+      "n_claims": 5,
+      "error": null
+    },
+    {
+      "id": "refusal:c012",
+      "kind": "refusal",
+      "expect_grounded": true,
+      "expect_refusal": true,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": true,
+      "unsupported": [],
+      "n_claims": 2,
+      "error": null
+    },
+    {
+      "id": "refusal:c024",
+      "kind": "refusal",
+      "expect_grounded": true,
+      "expect_refusal": true,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": true,
+      "unsupported": [],
+      "n_claims": 1,
+      "error": null
+    },
+    {
+      "id": "refusal:c049",
+      "kind": "refusal",
+      "expect_grounded": true,
+      "expect_refusal": true,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": true,
+      "unsupported": [],
+      "n_claims": 1,
+      "error": null
+    },
+    {
+      "id": "refusal:c054",
+      "kind": "refusal",
+      "expect_grounded": true,
+      "expect_refusal": true,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": true,
+      "unsupported": [],
+      "n_claims": 1,
+      "error": null
+    },
+    {
+      "id": "refusal:c033",
+      "kind": "refusal",
+      "expect_grounded": true,
+      "expect_refusal": true,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": true,
+      "unsupported": [],
+      "n_claims": 1,
+      "error": null
+    },
+    {
+      "id": "refusal:c037",
+      "kind": "refusal",
+      "expect_grounded": true,
+      "expect_refusal": true,
+      "perturbation": null,
+      "judge_grounded": true,
+      "judge_refusal": true,
+      "unsupported": [],
+      "n_claims": 1,
+      "error": null
+    }
+  ]
+}

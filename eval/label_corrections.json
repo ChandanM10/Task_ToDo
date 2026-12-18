@@ -36,7 +36,7 @@
     "field": "reference_answer",
     "original": "Dashain ko sabai paanch din sabai branch banda huncha.",
     "corrected": "Dashain ko pahilo din sabai branch banda huncha. Aru public holiday ma branch haru Sunday ko samaya anusar khulcha.",
-    "found_by": "LLM-judge groundedness check of every reference against its cited documents (numbers are spelled out, so the numeric rule missed it)",
+    "found_by": "reading the references against the KB (the number is spelled out, so the numeric rule cannot see it); confirmed independently by the judge, which flags this reference as unsupported (results/judge_validation.md)",
     "reason": "03-opening-hours.md: all branches close on the first day of Dashain; on all other public holidays they run Sunday hours. The label says all five days are closed. (The KB line itself is awkward: it also says Ghatasthapana is a normal day.)"
   }
 ]

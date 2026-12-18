@@ -12,7 +12,7 @@ import json
 import tiktoken
 
 from engine.guards import PROFILE
-from engine.llm import LLM, parse_json
+from engine.llm import LLM, BudgetExhausted, parse_json
 from eval.common import load_records
 
 JUDGE_MODEL = "qwen/qwen3.8-27b"
@@ -59,14 +59,35 @@ def judge_items(items: list[dict], offline: bool = False, step: str = "judge") -
     if cur:
         batches.append(cur)
 
-    out: dict[str, dict] = {}
+    out: dict[str, dict] = {it["id"]: {"error": "not judged: judge quota exhausted", "claims": [], "refusal": None, "correct": "na"} for it in items}
     usage = []
+    _judge_batches(llm, batches, out, usage, step)
+    missing = [it for it in items if out[it["id"]].get("error") == "missing from judge output"]
+    if missing:  # the judge occasionally drops an item from a batch: one retry, one item per call
+        _judge_batches(llm, [[it] for it in missing], out, usage, step + "_retry")
+    unjudged = sum("error" in v for v in out.values())
+    if unjudged:
+        print(f"  {unjudged} of {len(items)} items unjudged")
+    return out
+
+
+def _judge_batches(llm: LLM, batches: list[list[dict]], out: dict, usage: list, step: str) -> None:
+    quota_hit = False
     for batch in batches:
         user = "\n\n=====\n\n".join(_item_text(it) for it in batch)
-        text, rec = llm.chat(step, JUDGE_MODEL, [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}],
-                             temperature=0, response_format={"type": "json_object"}, max_completion_tokens=3000)
+        try:
+            text, rec = llm.chat(step, JUDGE_MODEL, [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}],
+                                 temperature=0, response_format={"type": "json_object"}, max_completion_tokens=3000)
+        except BudgetExhausted as e:  # skip this batch; later batches may still be cached
+            if not quota_hit:
+                print(f"  judge quota exhausted, uncached batches left unjudged: {str(e)[:100]}")
+            quota_hit = True
+            llm.offline = True  # only cached batches from here on
+            continue
         usage.append(rec.as_dict())
         data = parse_json(text) or {}
+        if isinstance(data, list):  # some batches come back as a bare list of items
+            data = {"items": data}
         got = {str(x.get("id")): x for x in data.get("items", []) if isinstance(x, dict)}
         for it in batch:
             x = got.get(it["id"])
@@ -75,7 +96,6 @@ def judge_items(items: list[dict], offline: bool = False, step: str = "judge") -
                 continue
             out[it["id"]] = {"claims": x.get("claims") or [], "refusal": bool(x.get("refusal")), "correct": x.get("correct", "na"),
                              "judge_usage": {**rec.as_dict(), "batch_size": len(batch)}}
-    return out
 
 
 def judge_outputs(outs: list[dict], offline: bool = False) -> dict[str, dict]:
