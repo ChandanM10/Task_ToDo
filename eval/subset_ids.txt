@@ -1,0 +1,22 @@
+# Stratified 16-message subset for the like-for-like baseline comparison.
+# Chosen BEFORE any model run, by hand, to cover every lang_mode (4 each), all three
+# kb_answerable states (7 true / 5 false / 4 null) and the tags README.md calls out:
+# long-table, negative-fact, kb-gap, prompt-injection, ambiguous-number, echo-trap,
+# phone-in-words, devanagari-digits, code-switch. Reason it exists: the free-tier key
+# allows 100 requests/day/model and the baseline needs ~4.5 calls per message.
+c002
+c009
+c013
+c018
+c022
+c024
+c028
+c040
+c041
+c046
+c049
+c050
+c057
+c058
+c059
+c060
