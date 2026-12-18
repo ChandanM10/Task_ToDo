@@ -1,0 +1,262 @@
+{
+  "tag": "engine__gpt-oss-120b__all60",
+  "messages": 60,
+  "expected_messages": 60,
+  "system": "engine",
+  "model": "openai/gpt-oss-120b",
+  "lead": {
+    "name": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "wrong_value": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "errors": []
+    },
+    "phone": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "wrong_value": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "errors": []
+    },
+    "preferred_branch": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "wrong_value": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "errors": []
+    }
+  },
+  "lead_original_labels": {
+    "name": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "wrong_value": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "errors": []
+    },
+    "phone": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 1,
+      "wrong_value": 0,
+      "precision": 1.0,
+      "recall": 0.875,
+      "errors": [
+        "c009: missed '7781920334'"
+      ]
+    },
+    "preferred_branch": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "wrong_value": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "errors": []
+    }
+  },
+  "lead_variants": {
+    "deterministic": {
+      "name": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "wrong_value": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "errors": []
+      },
+      "phone": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "wrong_value": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "errors": []
+      },
+      "preferred_branch": {
+        "tp": 14,
+        "fp": 0,
+        "fn": 0,
+        "wrong_value": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "errors": []
+      }
+    },
+    "llm_shadow": {
+      "name": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "wrong_value": 0,
+        "precision": 1.0,
+        "recall": 0.667,
+        "errors": [
+          "c036: missed 'अनिता गुरुङ'"
+        ]
+      },
+      "phone": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "wrong_value": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "errors": []
+      },
+      "preferred_branch": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 9,
+        "wrong_value": 0,
+        "precision": 1.0,
+        "recall": 0.308,
+        "errors": [
+          "c012: missed 'jhamsikhel'",
+          "c018: missed 'thamel'",
+          "c023: missed 'baluwatar'",
+          "c026: missed 'baluwatar'",
+          "c035: missed 'jhamsikhel'",
+          "c036: missed 'baluwatar'",
+          "c044: missed 'thamel'",
+          "c046: missed 'thamel'",
+          "c051: missed 'baluwatar'"
+        ]
+      }
+    }
+  },
+  "judged": 39,
+  "refusal": {
+    "correct_refusal_rate (kb_answerable=false)": 1.0,
+    "false_refusal_rate (kb_answerable=true)": 0.0,
+    "refusal_rate (no question asked)": 0.0,
+    "n": {
+      "True": 26,
+      "False": 10,
+      "None": 3
+    },
+    "correct_refusal_rate_original_labels": 1.0
+  },
+  "groundedness": {
+    "grounded_replies (all)": 0.923,
+    "grounded_replies (non-refusals)": 0.897,
+    "claim_support_rate": 0.977,
+    "claims": 129,
+    "unsupported_claims": [
+      "c010: The customer's phone number is 9841223344",
+      "c022: The bot has noted the customer's phone number as 9841234567",
+      "c031: जिम फ्लोर प्रयोग हप्ताको १०:००-१६:०० बीचको अफ-पीक समयमा मात्र गर्न सकिन्छ"
+    ]
+  },
+  "refusal_exact_from_template": {
+    "correct_refusal_rate (kb_answerable=false)": 1.0,
+    "false_refusal_rate (kb_answerable=true)": 0.0,
+    "refusal_rate (no question asked)": 0.0,
+    "n": {
+      "True": 40,
+      "False": 14,
+      "None": 6
+    },
+    "false_refusals": [],
+    "missed_refusals": []
+  },
+  "answer_correctness (kb_answerable=true, judge vs reference)": {
+    "partial": 0.731,
+    "yes": 0.269
+  },
+  "numeric_grounding": {
+    "replies_with_unsupported_numbers": 0,
+    "rate_ok": 1.0,
+    "examples": []
+  },
+  "script_match": {
+    "rate": 1.0,
+    "en": 1.0,
+    "mixed": 1.0,
+    "ne_deva": 1.0,
+    "ne_latin": 1.0
+  },
+  "language_match (romanised Nepali must get romanised Nepali)": 1.0,
+  "retrieval_family_recall": 0.975,
+  "cost_by_step": {
+    "generate": {
+      "calls": 54,
+      "calls_per_msg": 0.9,
+      "input_tokens": 83323,
+      "output_tokens": 6557,
+      "reasoning_tokens": 2525,
+      "tokens_per_msg": 1498.0,
+      "cost_usd": 0.030843,
+      "cost_per_msg_usd": 0.000514,
+      "latency_s_total": 49.767
+    },
+    "guard": {
+      "calls": 0,
+      "calls_per_msg": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "tokens_per_msg": 0.0,
+      "cost_usd": 0.0,
+      "cost_per_msg_usd": 0.0,
+      "latency_s_total": 0.04
+    },
+    "retrieve": {
+      "calls": 0,
+      "calls_per_msg": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "tokens_per_msg": 0.0,
+      "cost_usd": 0.0,
+      "cost_per_msg_usd": 0.0,
+      "latency_s_total": 0.006
+    },
+    "template": {
+      "calls": 0,
+      "calls_per_msg": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "tokens_per_msg": 0.0,
+      "cost_usd": 0.0,
+      "cost_per_msg_usd": 0.0,
+      "latency_s_total": 0.0
+    },
+    "understand": {
+      "calls": 0,
+      "calls_per_msg": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "tokens_per_msg": 0.0,
+      "cost_usd": 0.0,
+      "cost_per_msg_usd": 0.0,
+      "latency_s_total": 0.014
+    }
+  },
+  "totals": {
+    "provider_calls": 54,
+    "calls_per_msg": 0.9,
+    "max_calls_one_msg": 1,
+    "tokens": 89880,
+    "tokens_per_msg": 1498.0,
+    "cost_usd": 0.030843,
+    "cost_per_msg_usd": 0.000514,
+    "latency_mean_s": 0.83,
+    "latency_p95_s": 1.613,
+    "rate_limit_wait_s_excluded": 484.9,
+    "reply_chars_mean": 143
+  }
+}

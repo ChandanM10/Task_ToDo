@@ -24,6 +24,7 @@ import statistics
 from collections import defaultdict
 
 from engine.guards import unsupported_numbers
+from engine.leads import phone_candidates
 from engine.retrieval import family
 from engine.text import ascii_digits, dominant_script, lang_mode
 from eval.common import load_records
@@ -98,7 +99,7 @@ def report(outs: list[dict], judgments: dict, tag: str, n_expected: int) -> dict
     r["lead_variants"] = {v: lead_metrics(outs, labels, key=v) for v in variants}
 
     # --- refusal / groundedness / correctness (judge)
-    j = {k: v for k, v in judgments.items() if k in labels}
+    j = {k: v for k, v in judgments.items() if k in labels and not v.get("error")}
     r["judged"] = len([o for o in outs if o["id"] in j])
     by_state = defaultdict(list)
     by_state_orig = defaultdict(list)
@@ -135,6 +136,20 @@ def report(outs: list[dict], judgments: dict, tag: str, n_expected: int) -> dict
         "claims": claims_total,
         "unsupported_claims": unsupported,
     }
+    # Engine only: its refusal text is a fixed template, so its self-reported status is exactly
+    # what the customer saw; no judge needed, all messages counted.
+    if any(o.get("status") for o in outs):
+        st = defaultdict(list)
+        for o in outs:
+            st[str(labels[o["id"]]["kb_answerable"])].append(o.get("status") == "not_in_kb")
+        r["refusal_exact_from_template"] = {
+            "correct_refusal_rate (kb_answerable=false)": _pct(st["False"]),
+            "false_refusal_rate (kb_answerable=true)": _pct(st["True"]),
+            "refusal_rate (no question asked)": _pct(st["None"]),
+            "n": {k: len(v) for k, v in st.items()},
+            "false_refusals": [o["id"] for o in outs if labels[o["id"]]["kb_answerable"] is True and o.get("status") == "not_in_kb"],
+            "missed_refusals": [o["id"] for o in outs if labels[o["id"]]["kb_answerable"] is False and o.get("status") != "not_in_kb"],
+        }
     n_ans = sum(correct.values())
     r["answer_correctness (kb_answerable=true, judge vs reference)"] = {
         k: round(v / n_ans, 3) for k, v in sorted(correct.items())} if n_ans else {}
@@ -143,6 +158,7 @@ def report(outs: list[dict], judgments: dict, tag: str, n_expected: int) -> dict
     num_bad = []
     for o in outs:
         cust = labels[o["id"]]["message"] + " " + " ".join(t["text"] for t in labels[o["id"]]["history"] if t["role"] == "customer")
+        cust += " " + " ".join(d for d, _ in phone_candidates(cust))  # numbers spelled in words
         bad = unsupported_numbers(o["reply"], o.get("context", ""), cust)
         if bad:
             num_bad.append(f"{o['id']}: {bad}")
@@ -244,6 +260,11 @@ def to_markdown(r: dict) -> str:
     for k in ("grounded_replies (all)", "grounded_replies (non-refusals)", "claim_support_rate"):
         out.append(f"- {k}: **{_fmt(g[k])}** ({g['claims']} claims)" if k == "claim_support_rate" else f"- {k}: **{_fmt(g[k])}**")
     out.append(f"- answer correctness vs reference: {r['answer_correctness (kb_answerable=true, judge vs reference)']}")
+    if r.get("refusal_exact_from_template"):
+        x = r["refusal_exact_from_template"]
+        out += ["", "Refusals, exact (engine refusal text is a template, so status = what the customer saw; all messages, no judge):",
+                f"- correct-refusal rate: **{_fmt(x['correct_refusal_rate (kb_answerable=false)'])}**, false-refusal rate: **{_fmt(x['false_refusal_rate (kb_answerable=true)'])}**, "
+                f"refusal when nothing asked: **{_fmt(x['refusal_rate (no question asked)'])}**; n={x['n']}; false refusals {x['false_refusals']}, missed {x['missed_refusals']}"]
     if g["unsupported_claims"]:
         out += ["", "Unsupported claims:"] + [f"- {c}" for c in g["unsupported_claims"]]
     ng = r["numeric_grounding"]
