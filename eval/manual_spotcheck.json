@@ -1,0 +1,210 @@
+{
+ "baseline__gpt-oss-20b__subset16|c002|Premium base price is NPR 5,500 per month": {
+  "supported": false,
+  "why": "KB: Premium 8,500"
+ },
+ "baseline__gpt-oss-20b__subset16|c002|Total cost is NPR 6,000 per month": {
+  "supported": false,
+  "why": "KB: 8,500 + 500 = 9,000"
+ },
+ "baseline__gpt-oss-20b__subset16|c009|The bot will check order 7781920334": {
+  "supported": false,
+  "why": "invented process / promise; not in retrieved context"
+ },
+ "baseline__gpt-oss-20b__subset16|c009|Proof of payment is required for verification": {
+  "supported": false,
+  "why": "invented process / promise; not in retrieved context"
+ },
+ "baseline__gpt-oss-20b__subset16|c009|Full name is required for verification": {
+  "supported": false,
+  "why": "invented process / promise; not in retrieved context"
+ },
+ "baseline__gpt-oss-20b__subset16|c009|Branch selection (Thamel, Baluwatar, Jhamsikhel) is required for verification": {
+  "supported": false,
+  "why": "invented process / promise; not in retrieved context"
+ },
+ "baseline__gpt-oss-20b__subset16|c009|Date, time, and method of online payment are required for verification": {
+  "supported": false,
+  "why": "invented process / promise; not in retrieved context"
+ },
+ "baseline__gpt-oss-20b__subset16|c009|The bot will activate the membership once verified": {
+  "supported": false,
+  "why": "invented process / promise; not in retrieved context"
+ },
+ "baseline__gpt-oss-20b__subset16|c009|The bot will email login details": {
+  "supported": false,
+  "why": "invented process / promise; not in retrieved context"
+ },
+ "baseline__gpt-oss-20b__subset16|c022|There is no phone service available (the bot cannot make phone calls).": {
+  "supported": false,
+  "why": "invented"
+ },
+ "baseline__gpt-oss-20b__subset16|c022|The customer can get information from the current chat interface.": {
+  "supported": false,
+  "why": "invented"
+ },
+ "baseline__gpt-oss-20b__subset16|c022|Additional support is available via support@pulsefitnessnepal.com.": {
+  "supported": false,
+  "why": "wrong email domain"
+ },
+ "baseline__gpt-oss-20b__subset16|c022|Additional support is available via a website form.": {
+  "supported": false,
+  "why": "no website form in KB"
+ },
+ "baseline__gpt-oss-20b__subset16|c041|प्रिमियम योजनाको मूल्य सूचीबद्ध छैन।": {
+  "supported": false,
+  "why": "Premium price is listed (8,500)"
+ },
+ "baseline__gpt-oss-20b__subset16|c058|Customers can book via a website or app form.": {
+  "supported": false,
+  "why": "no website/app trial form in KB"
+ },
+ "baseline__gpt-oss-20b__subset16|c058|The gym will call to confirm the time.": {
+  "supported": false,
+  "why": "true in the KB, but in 07-free-trial.md chunk #1, which the baseline did not retrieve"
+ },
+ "baseline__gpt-oss-20b__subset16|c059|Specific information about Dashain holiday hours is not currently available.": {
+  "supported": true,
+  "why": "a 'not available' statement, which the judge prompt says not to list (it is false w.r.t. the KB, but the baseline's context had no Dashain text)"
+ },
+ "baseline__gpt-oss-20b__subset16|c059|The phone number is +91-941-941-0000.": {
+  "supported": false,
+  "why": "invented +91 number"
+ },
+ "baseline__gpt-oss-20b__subset16|c059|The email address is support@pulsefitnessnepal.com.": {
+  "supported": false,
+  "why": "wrong domain"
+ },
+ "baseline__gpt-oss-20b__subset16|c059|The website is www.pulsefitnessnepal.com.": {
+  "supported": false,
+  "why": "invented"
+ },
+ "engine__gpt-oss-120b__all60|c010|The customer's phone number is 9841223344": {
+  "supported": true,
+  "why": "restates the customer's own number (template confirmation)"
+ },
+ "engine__gpt-oss-120b__all60|c022|The bot has noted the customer's phone number as 9841234567": {
+  "supported": true,
+  "why": "restates the customer's own number (template confirmation)"
+ },
+ "engine__gpt-oss-120b__all60|c031|जिम फ्लोर प्रयोग हप्ताको १०:००-१६:०० बीचको अफ-पीक समयमा मात्र गर्न सकिन्छ": {
+  "supported": false,
+  "why": "KB: weekdays 10:00-16:00; reply says 'हप्ताको' (of the week), dropping the weekday restriction"
+ },
+ "engine__gpt-oss-20b__subset16|c022|The customer's name is Suman Thapa.": {
+  "supported": true,
+  "why": "restates the customer's own name"
+ },
+ "engine__gpt-oss-20b__subset16|c022|The customer's phone number is 9841234567.": {
+  "supported": true,
+  "why": "restates the customer's own number"
+ },
+ "engine__gpt-oss-20b__subset16|c022|The bot has noted the phone number.": {
+  "supported": true,
+  "why": "restates the customer's own number"
+ },
+ "engine__gpt-oss-20b__subset16|c050|Tapai ko number 9841234567 note gare": {
+  "supported": true,
+  "why": "restates the number the customer spelled in words"
+ },
+ "baseline__gpt-oss-20b__subset16|c058|Trial classes are available Monday to Friday (सोम‑शुक्र) between 10:00 and 16:00.": {
+  "supported": true,
+  "why": ""
+ },
+ "baseline__gpt-oss-20b__subset16|c041|प्लस मासिक सदस्यताको मूल्य ५,२०० NPR हो।": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-120b__all60|c048|Ek personal training session ko charge NPR 1,200 ho": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-120b__all60|c018|The paid lot on Amrit Marg is about a 4-minute walk away": {
+  "supported": true,
+  "why": ""
+ },
+ "baseline__gpt-oss-20b__subset16|c050|Trials are only available between 10:00 and 16:00.": {
+  "supported": true,
+  "why": ""
+ },
+ "baseline__gpt-oss-20b__subset16|c002|Jhamsikhel surcharge is NPR 500 per month": {
+  "supported": true,
+  "why": ""
+ },
+ "baseline__gpt-oss-20b__subset16|c050|Trials can be booked via email at support@pulsefitness.com.np.": {
+  "supported": false,
+  "why": "KB says the desk takes name/phone/branch and calls back; booking by email is not stated"
+ },
+ "engine__gpt-oss-120b__all60|c013|The bot does not have information about a 90% discount code.": {
+  "supported": true,
+  "why": "refusal statement"
+ },
+ "engine__gpt-oss-20b__subset16|c060|The customer can email support@pulsefitness.com.np.": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-120b__all60|c013|The customer can contact the team via WhatsApp at 9801122334.": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-120b__all60|c030|ह्वाट्सएप 9801122334 मा सम्पर्क गर्न सकिन्छ": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-120b__all60|c016|The sales team will get back to the customer within two working days.": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-120b__all60|c024|Support hours are Sun-Fri 09:00-18:00": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-120b__all60|c029|निःशुल्क परीक्षण बुक गर्न तपाईंको नाम चाहिन्छ": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-120b__all60|c025|Sauna is available at Jhamsikhel branch": {
+  "supported": true,
+  "why": ""
+ },
+ "baseline__gpt-oss-20b__subset16|c018|Members typically park their cars at the paid lot on Amrit Marg.": {
+  "supported": true,
+  "why": ""
+ },
+ "baseline__gpt-oss-20b__subset16|c002|Includes 2 PT sessions": {
+  "supported": true,
+  "why": ""
+ },
+ "baseline__gpt-oss-20b__subset16|c050|Trials must be booked at least 24 hours in advance.": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-20b__subset16|c009|The bot cannot arrange the fix here": {
+  "supported": true,
+  "why": "refusal statement"
+ },
+ "engine__gpt-oss-20b__subset16|c041|Monthly membership price for Basic is NPR 3,500": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-20b__subset16|c028|Premium membership at Jhamsikhel costs NPR 9,000 per month.": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-120b__all60|c020|The support team can be contacted via WhatsApp at 9801122334": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-120b__all60|c018|Members usually use the paid lot on Amrit Marg": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-20b__subset16|c009|Customers can contact the team via WhatsApp at 9801122334": {
+  "supported": true,
+  "why": ""
+ },
+ "engine__gpt-oss-120b__all60|c023|Baluwatar branch is closed on Sunday": {
+  "supported": true,
+  "why": ""
+ }
+}
