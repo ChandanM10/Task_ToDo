@@ -1,0 +1,84 @@
+{
+  "calls": 6,
+  "usd": 0.00415989,
+  "records": [
+    {
+      "step": "synthetic_queries",
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 1123,
+      "output_tokens": 571,
+      "reasoning_tokens": 43,
+      "cached_input_tokens": 0,
+      "latency_s": 2.2416,
+      "wait_s": 0.0,
+      "replayed": true,
+      "cost_usd": 0.000776,
+      "error": null
+    },
+    {
+      "step": "synthetic_queries",
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 1236,
+      "output_tokens": 679,
+      "reasoning_tokens": 42,
+      "cached_input_tokens": 256,
+      "latency_s": 1.7673,
+      "wait_s": 0.0,
+      "replayed": true,
+      "cost_usd": 0.00084773,
+      "error": null
+    },
+    {
+      "step": "synthetic_queries",
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 1126,
+      "output_tokens": 540,
+      "reasoning_tokens": 45,
+      "cached_input_tokens": 0,
+      "latency_s": 1.6448,
+      "wait_s": 0.0,
+      "replayed": true,
+      "cost_usd": 0.00075498,
+      "error": null
+    },
+    {
+      "step": "synthetic_queries",
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 1063,
+      "output_tokens": 573,
+      "reasoning_tokens": 38,
+      "cached_input_tokens": 0,
+      "latency_s": 1.635,
+      "wait_s": 0.0,
+      "replayed": true,
+      "cost_usd": 0.00075762,
+      "error": null
+    },
+    {
+      "step": "synthetic_queries",
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 1057,
+      "output_tokens": 568,
+      "reasoning_tokens": 42,
+      "cached_input_tokens": 0,
+      "latency_s": 1.6385,
+      "wait_s": 0.0,
+      "replayed": true,
+      "cost_usd": 0.00075209,
+      "error": null
+    },
+    {
+      "step": "synthetic_queries",
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 473,
+      "output_tokens": 222,
+      "reasoning_tokens": 36,
+      "cached_input_tokens": 256,
+      "latency_s": 1.2451,
+      "wait_s": 0.0,
+      "replayed": false,
+      "cost_usd": 0.00027147,
+      "error": null
+    }
+  ]
+}

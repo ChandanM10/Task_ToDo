@@ -1,0 +1,84 @@
+{"doc": "01-about.md", "lang_mode": "ne_latin", "query": "Pulse Fitness ko total member kati cha?"}
+{"doc": "01-about.md", "lang_mode": "ne_latin_sloppy", "query": "kati branches cha pulse fitness ma?"}
+{"doc": "01-about.md", "lang_mode": "ne_deva", "query": "पल्स फिटनेसमा स्विमिङ पूल छ कि छैन?"}
+{"doc": "01-about.md", "lang_mode": "mixed", "query": "Pulse Fitness मा staff English बोल्छन् कि Nepali?"}
+{"doc": "02-locations.md", "lang_mode": "ne_latin", "query": "Thamel branch ko studio room kati cha?"}
+{"doc": "02-locations.md", "lang_mode": "ne_latin_sloppy", "query": "Baluwatar ko floor area kasto cha?"}
+{"doc": "02-locations.md", "lang_mode": "ne_deva", "query": "झामसिकेल शाखा कहाँ स्थित छ?"}
+{"doc": "02-locations.md", "lang_mode": "mixed", "query": "Baluwatar branch को entrance side stairs मा छ कि cafe बाट?"}
+{"doc": "03-opening-hours.md", "lang_mode": "ne_latin", "query": "Thamel branch ko Sunday timing k ho?"}
+{"doc": "03-opening-hours.md", "lang_mode": "ne_latin_sloppy", "query": "Jhamsikhel ma Saturday ko closing time kati?"}
+{"doc": "03-opening-hours.md", "lang_mode": "ne_deva", "query": "Baluwatar शाखा रविवार बन्द हुन्छ?"}
+{"doc": "03-opening-hours.md", "lang_mode": "mixed", "query": "Dashain ko first day ma सबै branches closed हुन्छन् कि?"}
+{"doc": "04-membership-pricing.md#plan-comparison", "lang_mode": "ne_latin", "query": "Basic plan ko 6 months ko price kati ho?"}
+{"doc": "04-membership-pricing.md#plan-comparison", "lang_mode": "ne_latin_sloppy", "query": "Plus plan ma group class unlimited cha ki?"}
+{"doc": "04-membership-pricing.md#plan-comparison", "lang_mode": "ne_deva", "query": "प्रिमियम प्लानमा कति पर्सनल ट्रेनिङ सेसन छन्?"}
+{"doc": "04-membership-pricing.md#plan-comparison", "lang_mode": "mixed", "query": "Premium plan मा guest passes कति मिल्छ?"}
+{"doc": "04-membership-pricing.md#one-time-and-short-term", "lang_mode": "ne_latin", "query": "registration fee kati parcha?"}
+{"doc": "04-membership-pricing.md#one-time-and-short-term", "lang_mode": "ne_latin_sloppy", "query": "day pass thamel ko price k ho?"}
+{"doc": "04-membership-pricing.md#one-time-and-short-term", "lang_mode": "ne_deva", "query": "लकर रेंटलको मासिक शुल्क कति हो?"}
+{"doc": "04-membership-pricing.md#one-time-and-short-term", "lang_mode": "mixed", "query": "Can I get a freeze fee waiver on a 6‑month plan?"}
+{"doc": "04-membership-pricing.md#discounts", "lang_mode": "ne_latin", "query": "student discount kati percent ho?"}
+{"doc": "04-membership-pricing.md#discounts", "lang_mode": "ne_latin_sloppy", "query": "couple discount ko condition ke ho?"}
+{"doc": "04-membership-pricing.md#discounts", "lang_mode": "ne_deva", "query": "कॉर्पोरेट 25+ डिस्काउंट कति प्रतिशत छ?"}
+{"doc": "04-membership-pricing.md#discounts", "lang_mode": "mixed", "query": "If I refer a friend, do I get a free month on my 12‑month plan?"}
+{"doc": "04-membership-pricing.md#branch-surcharge", "lang_mode": "ne_latin", "query": "Jhamsikhel ma premium membership ko extra charge kati ho?"}
+{"doc": "04-membership-pricing.md#branch-surcharge", "lang_mode": "ne_latin_sloppy", "query": "All-Branch add‑on ko monthly fee kati parcha?"}
+{"doc": "04-membership-pricing.md#branch-surcharge", "lang_mode": "ne_deva", "query": "कुन शाखामा इन्स्टलमेंटको सुविधा छैन?"}
+{"doc": "04-membership-pricing.md#branch-surcharge", "lang_mode": "mixed", "query": "Do you offer EMI for the basic plan at any branch?"}
+{"doc": "07-free-trial.md", "lang_mode": "ne_latin", "query": "free trial ko age limit kati ho?"}
+{"doc": "07-free-trial.md", "lang_mode": "ne_latin_sloppy", "query": "Trial book garna kati ghanta agadi booking garnu parcha?"}
+{"doc": "07-free-trial.md", "lang_mode": "ne_deva", "query": "एकै व्यक्तिको प्रत्येक शाखामा कति ट्रायल मिल्न सक्छ?"}
+{"doc": "07-free-trial.md", "lang_mode": "mixed", "query": "Can I bring my passport as ID for the trial?"}
+{"doc": "09-group-classes.md", "lang_mode": "ne_latin", "query": "Plus plan ma yoga class kasto time ma chha?"}
+{"doc": "09-group-classes.md", "lang_mode": "ne_latin_sloppy", "query": "basic member le spin class kinla milxa ki?"}
+{"doc": "09-group-classes.md", "lang_mode": "ne_deva", "query": "कुन शाखामा रूफटप मोबिलिटी चल्छ?"}
+{"doc": "09-group-classes.md", "lang_mode": "mixed", "query": "MMA class available cha ki gym ma?"}
+{"doc": "10-class-schedule.md", "lang_mode": "ne_latin", "query": "Baluwatar ma HIIT class kun din haru ho?"}
+{"doc": "10-class-schedule.md", "lang_mode": "ne_latin_sloppy", "query": "Thamel ma yoga 07:00 ma start hunxa xa?"}
+{"doc": "10-class-schedule.md", "lang_mode": "ne_deva", "query": "जम्मसिखेलमा स्पिन क्लास कहिले हुन्छ?"}
+{"doc": "10-class-schedule.md", "lang_mode": "mixed", "query": "Zumba class Saturday at 10:00 thamel ma ho ki?"}
+{"doc": "11-personal-training.md", "lang_mode": "ne_latin", "query": "Premium member le kati PT session free pauncha?"}
+{"doc": "11-personal-training.md", "lang_mode": "ne_latin_sloppy", "query": "10 session package ko price kati ho?"}
+{"doc": "11-personal-training.md", "lang_mode": "ne_deva", "query": "सिंगल सत्रको अवधि कति मिनेटको हुन्छ?"}
+{"doc": "11-personal-training.md", "lang_mode": "mixed", "query": "If I cancel PT session less than 4 hours, will it count as used?"}
+{"doc": "13-payment-methods.md", "lang_mode": "ne_latin", "query": "eSewa bata payment garnu sakinchha?"}
+{"doc": "13-payment-methods.md", "lang_mode": "ne_latin_sloppy", "query": "visa card ma 2% fee lagxa ki?"}
+{"doc": "13-payment-methods.md", "lang_mode": "ne_deva", "query": "क्यास र सन्देश कस्तो तरिकाले प्राप्त हुन्छ?"}
+{"doc": "13-payment-methods.md", "lang_mode": "mixed", "query": "Can I get a VAT invoice if I pay with Khalti?"}
+{"doc": "15-freeze-policy.md", "lang_mode": "ne_latin", "query": "Kati din samma membership freeze garna milcha?"}
+{"doc": "15-freeze-policy.md", "lang_mode": "ne_latin_sloppy", "query": "monthly plan ma freeze ko cost kati xa?"}
+{"doc": "15-freeze-policy.md", "lang_mode": "ne_deva", "query": "मेडिकल फ्रिजको लागि कति दिनसम्म अनुमति छ?"}
+{"doc": "15-freeze-policy.md", "lang_mode": "mixed", "query": "Can I request a freeze through the app two days ahead?"}
+{"doc": "16-cancellation-refund.md", "lang_mode": "ne_latin", "query": "Monthly plan ma refund milcha ki?"}
+{"doc": "16-cancellation-refund.md", "lang_mode": "ne_latin_sloppy", "query": "60 din bhitra 6 month plan ko refund ko percent kati?"}
+{"doc": "16-cancellation-refund.md", "lang_mode": "ne_deva", "query": "रजिष्ट्रेशन शुल्क फिर्ता हुन्छैन भन्ने कुरा सही हो?"}
+{"doc": "16-cancellation-refund.md", "lang_mode": "mixed", "query": "If I stop my PT package for medical reasons, can I get a refund?"}
+{"doc": "18-membership-transfer.md", "lang_mode": "ne_latin", "query": "Membership transfer ko fee kati ho?"}
+{"doc": "18-membership-transfer.md", "lang_mode": "ne_latin_sloppy", "query": "Transfer garna ko lagi kati mahina baki hunu parcha?"}
+{"doc": "18-membership-transfer.md", "lang_mode": "ne_deva", "query": "छात्रवृत्ति सदस्यता अरूलाई ट्रान्सफर गर्न मिल्छ?"}
+{"doc": "18-membership-transfer.md", "lang_mode": "mixed", "query": "Do I need to bring my ID to the desk for a membership transfer?"}
+{"doc": "19-amenities.md", "lang_mode": "ne_latin", "query": "Thamel branch ma sauna cha ki?"}
+{"doc": "19-amenities.md", "lang_mode": "ne_latin_sloppy", "query": "Spin studio kaha available cha?"}
+{"doc": "19-amenities.md", "lang_mode": "ne_deva", "query": "रूफटॉप स्टुडियो केवल झम्सिकेलमा छ?"}
+{"doc": "19-amenities.md", "lang_mode": "mixed", "query": "Can I rent a locker at Baluwatar for 24 days?"}
+{"doc": "20-parking.md", "lang_mode": "ne_latin", "query": "Thamel ma scooter parking kati chha?"}
+{"doc": "20-parking.md", "lang_mode": "ne_latin_sloppy", "query": "Baluwatar ma car parking free cha ki?"}
+{"doc": "20-parking.md", "lang_mode": "ne_deva", "query": "झामसिखेलमा सडक पार्किङ्ग कसरी तिर्नु पर्छ?"}
+{"doc": "20-parking.md", "lang_mode": "mixed", "query": "Thamel branch ma car parking available cha ki?"}
+{"doc": "21-age-health-policy.md", "lang_mode": "ne_latin", "query": "16 barsa ko umra bhaye full membership milcha?"}
+{"doc": "21-age-health-policy.md", "lang_mode": "ne_latin_sloppy", "query": "14 ko baccha le gym floor use garna sakxa?"}
+{"doc": "21-age-health-policy.md", "lang_mode": "ne_deva", "query": "55 वर्षभन्दा माथि सदस्यलाई डाक्टरको clearance चाहिन्छ?"}
+{"doc": "21-age-health-policy.md", "lang_mode": "mixed", "query": "Kids class chha ki gym ma?"}
+{"doc": "22-women-only-hours.md", "lang_mode": "ne_latin", "query": "Thamel ma women-only time kati bajeko?"}
+{"doc": "22-women-only-hours.md", "lang_mode": "ne_latin_sloppy", "query": "Jhamsikhel ma studio women-only cha ki?"}
+{"doc": "22-women-only-hours.md", "lang_mode": "ne_deva", "query": "Baluwatar शाखामा महिलाहरुको विशेष समय छैन?"}
+{"doc": "22-women-only-hours.md", "lang_mode": "mixed", "query": "Women-only hour ma male members le kahile use garna sakchan?"}
+{"doc": "24-referral-corporate.md", "lang_mode": "ne_latin", "query": "Referral le extra month kati milcha?"}
+{"doc": "24-referral-corporate.md", "lang_mode": "ne_latin_sloppy", "query": "Corporate membership ma 10 employee ko discount kati ho?"}
+{"doc": "24-referral-corporate.md", "lang_mode": "ne_deva", "query": "कम्पनीले २५ भन्दा बढी कर्मचारीहरूका लागि कति प्रतिशत छुट पाउँछ?"}
+{"doc": "24-referral-corporate.md", "lang_mode": "mixed", "query": "Referral process मा desk ma record garna parcha ki?"}
+{"doc": "25-contact.md", "lang_mode": "ne_latin", "query": "email ko reply kati din ma aauchha?"}
+{"doc": "25-contact.md", "lang_mode": "ne_latin_sloppy", "query": "whatsapp ma kasto response time ho?"}
+{"doc": "25-contact.md", "lang_mode": "ne_deva", "query": "कुन समयमा फोन कल गर्न मिल्छ?"}
+{"doc": "25-contact.md", "lang_mode": "mixed", "query": "Can I get the sales desk email for corporate queries?"}
